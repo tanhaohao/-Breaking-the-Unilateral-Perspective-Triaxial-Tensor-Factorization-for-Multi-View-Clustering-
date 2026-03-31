@@ -4,7 +4,7 @@
 
 ## Contents
 
-- `main_clean.m`: entry script
+- `main_clean.m`: main script
 - `dataset2/`: required datasets for the current dataset list
 - `funs/`: all MATLAB function dependencies used by `main_clean.m`
 
